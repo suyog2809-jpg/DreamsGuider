@@ -1,0 +1,385 @@
+/* ==========================================================================
+   PORTALS & DASHBOARDS UI STYLING
+   Glassmorphic structures for student, mentor, and admin workspaces
+   ========================================================================== */
+
+.portal-wrapper {
+  min-height: 100vh;
+  padding: 100px 5% 50px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Authentication Views Styling */
+.auth-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 40px;
+}
+.auth-tabs {
+  display: flex;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--glass-border);
+}
+.auth-tab {
+  flex: 1;
+  padding: 15px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+.auth-tab.active {
+  color: var(--text-color);
+  border-bottom: 2px solid var(--accent-blue);
+}
+.auth-view {
+  display: none;
+}
+.auth-view.active {
+  display: block;
+}
+
+/* Unified Dashboard Shell Layout */
+.dashboard-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.dashboard-sidebar {
+  padding: 30px 20px;
+}
+.user-profile-widget {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--glass-border);
+}
+.user-avatar-large {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 auto 15px;
+}
+.user-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.user-role-badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 3px 10px;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  color: var(--accent-purple);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+.dashboard-menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.menu-item-btn {
+  width: 100%;
+  padding: 12px 18px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: var(--transition-smooth);
+}
+.menu-item-btn:hover, .menu-item-btn.active {
+  background: rgba(255,255,255,0.04);
+  color: var(--text-color);
+  border-color: var(--glass-border);
+}
+.menu-item-btn.active i {
+  color: var(--accent-blue);
+}
+
+/* Dashboard Body & Sub-panels */
+.dashboard-content-panel {
+  padding: 30px;
+  min-height: 500px;
+}
+.panel-view {
+  display: none;
+}
+.panel-view.active {
+  display: block;
+}
+
+/* Metric Stats Cards */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 35px;
+}
+.metric-card {
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.metric-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: rgba(0, 242, 254, 0.1);
+  color: var(--accent-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+.metric-details h4 {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.metric-val {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-top: 5px;
+}
+
+/* Card Lists & Tables */
+.list-section-header {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.progress-list-item {
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.item-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.progress-track-wrapper {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.progress-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.progress-bar-fill {
+  height: 100%;
+  background: var(--primary-gradient);
+  border-radius: 10px;
+}
+.progress-text {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+.status-applied {
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgb(59, 130, 246);
+  color: #60a5fa;
+}
+.status-review {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgb(245, 158, 11);
+  color: #fbbf24;
+}
+.status-accepted, .status-approved {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgb(16, 185, 129);
+  color: #34d399;
+}
+.status-rejected {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgb(239, 68, 68);
+  color: #f87171;
+}
+
+/* Notifications Feed */
+.notifications-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.notification-card {
+  padding: 16px 20px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+.notification-card.unread {
+  border-left: 3px solid var(--accent-blue);
+}
+.notification-icon-wrapper {
+  margin-top: 3px;
+  color: var(--accent-blue);
+}
+.notification-card.unread .notification-icon-wrapper {
+  color: var(--accent-purple);
+}
+.notification-details h5 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.notification-details p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.notification-time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 5px;
+}
+
+/* Verification Portal Specific Layout */
+.verify-portal-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px;
+  text-align: center;
+}
+.verify-input-group {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+}
+.verify-input-group input {
+  flex-grow: 1;
+  padding: 14px 20px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: 30px;
+  color: white;
+  outline: none;
+}
+.verify-input-group input:focus {
+  border-color: var(--accent-blue);
+}
+.verify-result-box {
+  margin-top: 30px;
+  padding: 24px;
+  text-align: left;
+  display: none;
+}
+.verify-result-box.active {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Mentor Actions & Lists */
+.project-review-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.project-review-table th, .project-review-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--glass-border);
+}
+.project-review-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.action-buttons-group {
+  display: flex;
+  gap: 10px;
+}
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+.action-approve {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgb(16, 185, 129);
+}
+.action-approve:hover {
+  background: rgb(16, 185, 129);
+  color: white;
+}
+.action-reject {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgb(239, 68, 68);
+}
+.action-reject:hover {
+  background: rgb(239, 68, 68);
+  color: white;
+}
+
+/* User List view for Admin Dashboard */
+.user-admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.user-admin-item {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .dashboard-shell { grid-template-columns: 1fr; }
+  .dashboard-sidebar { border-right: none; border-bottom: 1px solid var(--glass-border); }
+}

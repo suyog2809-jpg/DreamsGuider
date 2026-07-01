@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamsGuider | Transforming Dreams into Careers</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="DreamsGuider is a futuristic Software & IT Company providing live project training, internship programs, and career prep guidance for students and freshers.">
+  <meta name="keywords" content="DreamsGuider, IT Company, Internships, MERN Stack, AI development, Software courses, Placement assistance">
+  
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark">
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Premium Loading Screen -->
+  <div id="loader-screen" class="loader-screen">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">DREAMSGUIDER</div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor-inner"></div>
+  <div class="custom-cursor-outer"></div>
+
+  <!-- Dynamic Particle Canvas Background -->
+  <div id="particles-js"></div>
+
+  <!-- Sticky Glass Navigation Bar -->
+  <nav id="navbar" class="navbar glass-card">
+    <div class="logo-container">
+      <div class="logo-icon">DG</div>
+      <span class="logo-text">Dreams<span>Guider</span></span>
+    </div>
+    
+    <ul class="nav-menu">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#courses" class="nav-link">Courses</a></li>
+      <li><a href="#internships" class="nav-link">Internships</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#technologies" class="nav-link">Technologies</a></li>
+      <li><a href="#workflow" class="nav-link">Workflow</a></li>
+      <li><a href="#stories" class="nav-link">Stories</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+        <i class="fas fa-sun"></i>
+      </button>
+      <a href="/portal" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.85rem;">Portal</a>
+      
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1 class="hero-title-large">Build Your Dream Career with <span>DreamsGuider</span></h1>
+        <div class="typing-wrapper">
+          <span id="typing-text" class="hero-subtitle"></span>
+        </div>
+        <p style="color: var(--text-muted); margin-bottom: 35px; max-width: 500px;">
+          Bridge the massive gap between academic theory and real-world software workflows. Work on active production databases, build robust GitHub records, and get hired.
+        </p>
+        <div class="hero-buttons">
+          <a href="#courses" class="btn btn-primary">Explore Courses <i class="fas fa-arrow-right"></i></a>
+          <a href="/portal#signup" class="btn btn-secondary">Apply for Internship</a>
+        </div>
+      </div>
+
+      <div class="hero-graphics-container">
+        <div class="graphics-glow-sphere"></div>
+        <div class="graphics-card-container">
+          <div class="floating-glass-card glass-card card-f1">
+            <div class="card-logo-row">
+              <i class="fas fa-terminal"></i>
+              <span style="font-weight: 700;">Live Systems</span>
+            </div>
+            <div class="code-graphic-block">
+              const dreams = new DreamsGuider();<br>
+              await dreams.transformCareer();<br>
+              console.log("Success! hired = true");
+            </div>
+          </div>
+          <div class="floating-glass-card glass-card card-f2">
+            <div class="card-logo-row">
+              <i class="fas fa-graduation-cap"></i>
+              <span style="font-weight: 700;">Industry Prep</span>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              95% placement assistance rate mapped to leading multinational technology environments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="section-header">
+      <span class="section-tag">About Company</span>
+      <h2 class="section-title">Bridging Academia & <span>IT Industry</span></h2>
+      <p class="section-subtitle">We are a next-generation software development and training hub designed to build industry-ready specialists.</p>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <p style="margin-bottom: 20px;">
+          At DreamsGuider, we break the cycle of rote textbook learning. We operate as an active development house where students work alongside expert developers. By addressing production issues, building clean REST APIs, and participating in code sprints, you gain practical knowledge that makes your resume stand out.
+        </p>
+        <p style="margin-bottom: 30px;">
+          Our goal is to build future software engineers, web developers, DevOps masters, and AI specialists who can write high-quality code from day one.
+        </p>
+        <a href="/portal" class="btn btn-primary">Get Started Now</a>
+      </div>
+
+      <div class="about-bullets">
+        <div class="about-bullet-card glass-card">
+          <i class="fas fa-code"></i>
+          <h4>Practical Learning</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Build projects with database states, authentication flows, and dynamic routes.</p>
+        </div>
+        <div class="about-bullet-card glass-card">
+          <i class="fas fa-users"></i>
+          <h4>Industry Mentorship</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Direct code reviews, optimization tips, and feedback from active architects.</p>
+        </div>
+        <div class="about-bullet-card glass-card">
+          <i class="fas fa-file-contract"></i>
+          <h4>Resume & Portfolio</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Construct verified GitHub contributions that validate your work history.</p>
+        </div>
+        <div class="about-bullet-card glass-card">
+          <i class="fas fa-briefcase"></i>
+          <h4>Mock Interviews</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Systematic technical and behavioral evaluation rounds to help you prepare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="why-choose" class="section" style="background: rgba(255,255,255,0.01);">
+    <div class="section-header">
+      <span class="section-tag">Value Proposition</span>
+      <h2 class="section-title">Why <span>DreamsGuider</span>?</h2>
+      <p class="section-subtitle">A holistic environment focused on career success and technical growth.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card glass-card">
+        <div class="why-card-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Live Projects</h3>
+        <p>No placeholders. Work on active systems with standard deploy configurations and code reviews.</p>
+      </div>
+      <div class="why-card glass-card">
+        <div class="why-card-icon"><i class="fas fa-wallet"></i></div>
+        <h3>Stipend Opportunities</h3>
+        <p>Outstanding student performers receive monthly stipends and Pre-Placement Offers (PPOs).</p>
+      </div>
+      <div class="why-card glass-card">
+        <div class="why-card-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>Verifiable Credentials</h3>
+        <p>Every course completion yields a cryptographically verifiable registry ID, proving your accomplishments.</p>
+      </div>
+      <div class="why-card glass-card">
+        <div class="why-card-icon"><i class="fas fa-comments"></i></div>
+        <h3>Community Network</h3>
+        <p>Engage with peers, share resources, and collaborate on open-source projects via our Discord server.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="section">
+    <div class="section-header">
+      <span class="section-tag">Learning Pathways</span>
+      <h2 class="section-title">Explore <span>Domain Tracks</span></h2>
+      <p class="section-subtitle">Select from a variety of technical tracks tailored to current industry requirements.</p>
+    </div>
+
+    <div class="courses-filter-bar glass-card">
+      <div class="search-wrapper">
+        <i class="fas fa-search"></i>
+        <input type="text" id="course-search" placeholder="Search track (e.g., MERN, AI)...">
+      </div>
+      
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="web">Web Dev</button>
+        <button class="filter-tab" data-filter="ai">AI & ML</button>
+        <button class="filter-tab" data-filter="cloud">Cloud & DevOps</button>
+        <button class="filter-tab" data-filter="security">Security</button>
+      </div>
+    </div>
+
+    <div id="courses-grid" class="courses-grid">
+      <!-- Courses Rendered Dynamically via main.js -->
+    </div>
+  </section>
+
+  <!-- Internship Section -->
+  <section id="internships" class="section" style="background: rgba(255,255,255,0.01);">
+    <div class="section-header">
+      <span class="section-tag">Hands-on Experience</span>
+      <h2 class="section-title">IT Internship <span>Initiative</span></h2>
+      <p class="section-subtitle">Real tasks. Real pipelines. Gain hands-on experience under professional mentorship.</p>
+    </div>
+
+    <div class="internship-layout">
+      <div>
+        <p style="margin-bottom: 20px;">
+          Our internships mimic actual software agency environments. You will check out feature branches, run container configurations, write test suites, and deploy to staging environments.
+        </p>
+        <ul class="internship-highlights">
+          <li><i class="fas fa-check-double"></i> Agile scrum sprints and daily reviews</li>
+          <li><i class="fas fa-check-double"></i> Structured version control using Git & GitHub</li>
+          <li><i class="fas fa-check-double"></i> Weekly evaluations and technical demonstrations</li>
+          <li><i class="fas fa-check-double"></i> Direct contributions to live production systems</li>
+        </ul>
+        <p style="margin-bottom: 30px; font-weight:600; color: var(--accent-blue);">
+          *Performance-Based Stipend, Recommendation Letters, and Pre-Placement Offers (PPOs) awarded to exceptional interns.
+        </p>
+        <a href="/portal" class="btn btn-primary">Enter Internship Portal</a>
+      </div>
+
+      <div class="glass-card" style="padding: 40px; text-align: center;">
+        <h3 style="margin-bottom: 20px; font-weight:800;">Who Can Apply?</h3>
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:15px; text-align:left;">
+          <div class="glass-card" style="padding: 15px; border-color: rgba(255,255,255,0.03);">
+            <h5 style="color:var(--accent-blue);"><i class="fas fa-user-graduate"></i> Students</h5>
+            <p style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;">Work on projects during your semester.</p>
+          </div>
+          <div class="glass-card" style="padding: 15px; border-color: rgba(255,255,255,0.03);">
+            <h5 style="color:var(--accent-blue);"><i class="fas fa-user-check"></i> Freshers</h5>
+            <p style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;">Gain industry experience to strengthen your resume.</p>
+          </div>
+          <div class="glass-card" style="padding: 15px; border-color: rgba(255,255,255,0.03);">
+            <h5 style="color:var(--accent-blue);"><i class="fas fa-sync-alt"></i> Career Switchers</h5>
+            <p style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;">Build a verifiable portfolio in a new tech stack.</p>
+          </div>
+          <div class="glass-card" style="padding: 15px; border-color: rgba(255,255,255,0.03);">
+            <h5 style="color:var(--accent-blue);"><i class="fas fa-users-cog"></i> Graduates</h5>
+            <p style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;">Work in cross-functional agile teams.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="section-header">
+      <span class="section-tag">Agency Capabilities</span>
+      <h2 class="section-title">Our Professional <span>IT Services</span></h2>
+      <p class="section-subtitle">We design, deploy, and scale custom digital architectures for businesses worldwide.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card glass-card">
+        <div class="service-card-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Web & App Development</h3>
+        <p>Custom MERN stack web applications and responsive cross-platform mobile apps built to scale.</p>
+      </div>
+      <div class="service-card glass-card">
+        <div class="service-card-icon"><i class="fas fa-brain"></i></div>
+        <h3>AI & Cloud Solutions</h3>
+        <p>Large language model integrations, pipeline automations, and AWS/Azure cloud infrastructure scaling.</p>
+      </div>
+      <div class="service-card glass-card">
+        <div class="service-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Corporate Workshops</h3>
+        <p>Technical bootcamps, code optimization seminars, and modern workflow training for teams.</p>
+      </div>
+      <div class="service-card glass-card">
+        <div class="service-card-icon"><i class="fas fa-user-tie"></i></div>
+        <h3>Placement Guidance</h3>
+        <p>Portfolio consulting, mock interview programs, and direct candidate placement pipelines.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technologies Grid Section -->
+  <section id="technologies" class="section" style="background: rgba(255,255,255,0.01);">
+    <div class="section-header">
+      <span class="section-tag">Modern Stack</span>
+      <h2 class="section-title">Technologies <span>We Use</span></h2>
+      <p class="section-subtitle">Learn and build using standard tech stacks utilized by leading engineering groups.</p>
+    </div>
+
+    <div class="tech-slider-container">
+      <div class="tech-grid">
+        <div class="tech-item glass-card">
+          <i class="fab fa-react"></i>
+          <span>React / NextJS</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-node-js"></i>
+          <span>Node.js / Express</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-python"></i>
+          <span>Python</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-java"></i>
+          <span>Java / Spring</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-aws"></i>
+          <span>AWS Cloud</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-docker"></i>
+          <span>Docker</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fab fa-git-alt"></i>
+          <span>Git / GitHub</span>
+        </div>
+        <div class="tech-item glass-card">
+          <i class="fas fa-database"></i>
+          <span>MongoDB / SQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Workflow Timeline -->
+  <section id="workflow" class="section">
+    <div class="section-header">
+      <span class="section-tag">Our Pipeline</span>
+      <h2 class="section-title">The Student <span>Journey</span></h2>
+      <p class="section-subtitle">A step-by-step roadmap showing how we transform students into industry professionals.</p>
+    </div>
+
+    <div class="workflow-timeline">
+      <div class="workflow-item">
+        <div class="workflow-dot"></div>
+        <div class="workflow-content glass-card">
+          <h3>01. Assessment & Selection</h3>
+          <p>Register, evaluate your current technical skills, and select your career track.</p>
+        </div>
+      </div>
+      <div class="workflow-item">
+        <div class="workflow-dot"></div>
+        <div class="workflow-content glass-card">
+          <h3>02. Technical Labs</h3>
+          <p>Complete learning modules, work through hands-on labs, and build smaller projects under mentor supervision.</p>
+        </div>
+      </div>
+      <div class="workflow-item">
+        <div class="workflow-dot"></div>
+        <div class="workflow-content glass-card">
+          <h3>03. Live Projects & Internship</h3>
+          <p>Collaborate in active git branches, solve real-world problems, and contribute to production-ready products.</p>
+        </div>
+      </div>
+      <div class="workflow-item">
+        <div class="workflow-dot"></div>
+        <div class="workflow-content glass-card">
+          <h3>04. Career Prep & Placement</h3>
+          <p>Build your resume, participate in mock interviews, receive certification, and connect with hiring partners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counters Section -->
+  <section id="stats" class="section" style="background: var(--glass-bg); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">1000+</div>
+        <div class="stat-label">Students Trained</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100+</div>
+        <div class="stat-label">Internship Placements</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">50+</div>
+        <div class="stat-label">Industry Projects</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">30+</div>
+        <div class="stat-label">Expert Mentors</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">95%</div>
+        <div class="stat-label">Placement Success Rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Stories (Testimonial Slider) -->
+  <section id="stories" class="section">
+    <div class="section-header">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title">Success <span>Stories</span></h2>
+      <p class="section-subtitle">Hear from our graduates who successfully transitioned to full-time roles at leading tech companies.</p>
+    </div>
+
+    <div class="testimonial-container glass-card">
+      <div class="testimonial-slide active">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Suyog Pawar" class="testimonial-avatar">
+        <p class="testimonial-content">
+          "DreamsGuider helped me build practical skills. Working on live Git repositories and collaborating with developers prepared me for my technical rounds at Microsoft."
+        </p>
+        <h4 class="testimonial-author">Suyog Pawar</h4>
+        <span class="testimonial-role">Software Engineer, Microsoft</span>
+      </div>
+      
+      <div class="testimonial-slide">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Priya Patil" class="testimonial-avatar">
+        <p class="testimonial-content">
+          "The mentorship made all the difference. Learning DevOps concepts through live, hands-on server configurations gave me the confidence I needed to land my role at AWS."
+        </p>
+        <h4 class="testimonial-author">Priya Patil</h4>
+        <span class="testimonial-role">DevOps Architect, Cognizant</span>
+      </div>
+
+      <div class="testimonial-nav">
+        <button id="prev-testimonial" class="testimonial-nav-btn" aria-label="Previous testimonial"><i class="fas fa-arrow-left"></i></button>
+        <button id="next-testimonial" class="testimonial-nav-btn" aria-label="Next testimonial"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section id="faq" class="section" style="background: rgba(255,255,255,0.01);">
+    <div class="section-header">
+      <span class="section-tag">Queries</span>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-subtitle">Find answers to common questions about our training modules and internships.</p>
+    </div>
+
+    <div class="faq-accordion">
+      <div class="faq-item glass-card">
+        <div class="faq-header">
+          <span class="faq-question">How does the internship program work?</span>
+          <i class="faq-icon fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-body">
+          <p>
+            Our internship program mimics actual tech workflows. After completing core training, you will work in an agile team on active repositories, tackle tasks, and join stand-up calls under developer guidance.
+          </p>
+        </div>
+      </div>
+      
+      <div class="faq-item glass-card">
+        <div class="faq-header">
+          <span class="faq-question">Is the certificate verified?</span>
+          <i class="faq-icon fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-body">
+          <p>
+            Yes. Every certificate is issued with a unique registry ID that can be verified online. Employers can verify credentials instantly via our online verification page.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item glass-card">
+        <div class="faq-header">
+          <span class="faq-question">Are the training slots flexible?</span>
+          <i class="faq-icon fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-body">
+          <p>
+            We offer flexible learning options. Students can access recorded lectures, work in digital sandbox labs, and schedule weekly reviews with mentors to fit their classes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="section">
+    <div class="section-header">
+      <span class="section-tag">Insights</span>
+      <h2 class="section-title">Latest <span>Tech News</span></h2>
+      <p class="section-subtitle">Articles on career roadmap trends, new programming libraries, and design strategies.</p>
+    </div>
+
+    <div class="blog-grid">
+      <div class="blog-card glass-card">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=600&q=80" alt="Generative AI">
+        <div class="blog-card-content">
+          <div class="blog-meta-row">
+            <span>AI Domain</span>
+            <span>June 28, 2026</span>
+          </div>
+          <h3>Generative AI & Web Development</h3>
+          <p>Explore how modern APIs and prompt-based workflows are reshaping web engineering roles.</p>
+          <a href="#" class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="blog-card glass-card">
+        <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=600&q=80" alt="Cloud DevOps">
+        <div class="blog-card-content">
+          <div class="blog-meta-row">
+            <span>Cloud Infrastructure</span>
+            <span>June 25, 2026</span>
+          </div>
+          <h3>The Cloud DevOps Path</h3>
+          <p>A step-by-step roadmap to mastering Linux administration, Docker, Kubernetes, and CI/CD pipelines.</p>
+          <a href="#" class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section" style="background: rgba(255,255,255,0.01);">
+    <div class="section-header">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title">Reach Our <span>Offices</span></h2>
+      <p class="section-subtitle">Have questions? Send us a message and our team will get back to you shortly.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-list">
+          <div class="contact-info-card glass-card">
+            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4 style="margin-bottom: 5px;">Call Helpline</h4>
+              <p style="color: var(--accent-blue); font-weight:700;">+91 7499109845</p>
+            </div>
+          </div>
+          <div class="contact-info-card glass-card">
+            <div class="contact-info-icon"><i class="far fa-envelope"></i></div>
+            <div>
+              <h4 style="margin-bottom: 5px;">General Support</h4>
+              <p style="color: var(--accent-blue); font-weight:700;">pawarsuyog781@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-info-card glass-card">
+            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 style="margin-bottom: 5px;">Corporate Headquarters</h4>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">
+                DreamsGuider, Loni, Rahata Taluka, Ahilyanagar, Maharashtra, India.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-embed-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3759.513364951048!2d74.45330367503024!3d19.594770281720888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m5!1s0x3bdc5e8c14c55555%3A0xe5a363290467c699!2sLoni%20Kd.%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1717000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="contact-form glass-card">
+        <h3 style="margin-bottom: 20px; font-weight:800;">Send Message</h3>
+        <div id="contact-status" style="display: none; margin-bottom: 15px;"></div>
+        
+        <form id="dreams-contact-form">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" required placeholder="john@example.com">
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="contact-phone">Mobile Number</label>
+              <input type="tel" id="contact-phone" required placeholder="7499109845">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Inquiry Subject</label>
+              <input type="text" id="contact-subject" placeholder="e.g. Course Admission">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Your Message</label>
+            <textarea id="contact-message" rows="5" required placeholder="Explain your query in detail..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Query Node <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-container" style="margin-bottom: 15px;">
+          <div class="logo-icon">DG</div>
+          <span class="logo-text">Dreams<span>Guider</span></span>
+        </div>
+        <p>Transforming student career paths through hands-on project workflows and professional mentorship.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/917499109845" class="footer-social-btn" target="_blank" style="background:#25d366; color:white;"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#internships">Internships</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Support</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="/portal">Student Portal</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Latest Insights</h4>
+        <ul class="footer-links">
+          <li><a href="#blog">Generative AI Web</a></li>
+          <li><a href="#blog">DevOps Roadmap</a></li>
+          <li><a href="/portal">Verify Certificate</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DreamsGuider. All Rights Reserved. Transforming Dreams into Careers.</p>
+    </div>
+  </footer>
+
+  <!-- Floating AI Chat Assistant Drawer -->
+  <button id="chat-toggle" class="chat-assistant-toggle" aria-label="Open Chat Assistant">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+
+  <div id="chat-window" class="chat-assistant-window glass-card">
+    <div class="chat-header">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <i class="fas fa-robot"></i>
+        <h3>AI Career Guide</h3>
+      </div>
+      <button id="close-chat" style="background:none; border:none; color:white; cursor:pointer;"><i class="fas fa-times"></i></button>
+    </div>
+    
+    <div id="chat-messages" class="chat-body">
+      <div class="chat-message message-bot">
+        Hello! I am your DreamsGuider AI Career Assistant. How can I help you transform your career journey today?
+      </div>
+    </div>
+    
+    <div class="chat-footer">
+      <input type="text" id="chat-input" placeholder="Type a message...">
+      <button id="send-chat" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Client JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

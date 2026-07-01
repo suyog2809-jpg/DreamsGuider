@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamsGuider Portal | Student, Mentor & Admin Workspaces</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portal.css">
+</head>
+<body data-theme="dark">
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor-inner"></div>
+  <div class="custom-cursor-outer"></div>
+
+  <!-- Particles Canvas -->
+  <div id="particles-js"></div>
+
+  <!-- Header Branding Navbar -->
+  <header class="navbar glass-card scrolled" style="top: 10px; width: 90%; left: 5%;">
+    <div class="logo-container">
+      <div class="logo-icon">DG</div>
+      <span class="logo-text">Dreams<span>Guider</span> Portal</span>
+    </div>
+    <div class="nav-actions">
+      <a href="/" class="btn btn-secondary" style="padding: 8px 18px; font-size: 0.85rem;"><i class="fas fa-home"></i> Back to Site</a>
+    </div>
+  </header>
+
+  <main class="portal-wrapper">
+    
+    <!-- AUTHENTICATION FORM WRAPPER (Shown when logged out) -->
+    <div id="auth-shell" class="auth-container glass-card">
+      <div class="auth-tabs">
+        <button id="tab-login" class="auth-tab active">System Login</button>
+        <button id="tab-signup" class="auth-tab">Student Register</button>
+      </div>
+
+      <!-- Login Form View -->
+      <div id="view-login" class="auth-view active">
+        <div id="login-status" class="status-badge status-review" style="display: none; margin-bottom: 20px;"></div>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">Email address</label>
+            <input type="email" id="login-email" required placeholder="student@dreamsguider.com">
+          </div>
+          <div class="form-group">
+            <label for="login-password">Security Password</label>
+            <input type="password" id="login-password" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;">Authenticate Session <i class="fas fa-key"></i></button>
+        </form>
+        <div style="margin-top: 25px; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+          <p>Demo Student credentials: <strong>student@dreamsguider.com</strong> / <strong>password123</strong></p>
+          <p style="margin-top: 5px;">Demo Mentor credentials: <strong>mentor@dreamsguider.com</strong> / <strong>password123</strong></p>
+          <p style="margin-top: 5px;">Demo Admin credentials: <strong>admin@dreamsguider.com</strong> / <strong>admin123</strong></p>
+        </div>
+      </div>
+
+      <!-- Signup Form View -->
+      <div id="view-signup" class="auth-view">
+        <div id="signup-status" class="status-badge status-review" style="display: none; margin-bottom: 20px;"></div>
+        <form id="signup-form">
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" required placeholder="Suyog Pawar">
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="signup-email">Email Address</label>
+              <input type="email" id="signup-email" required placeholder="pawarsuyog781@gmail.com">
+            </div>
+            <div class="form-group">
+              <label for="signup-mobile">Mobile Number</label>
+              <input type="tel" id="signup-mobile" required placeholder="7499109845">
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="signup-college">College name</label>
+              <input type="text" id="signup-college" required placeholder="College Affiliation">
+            </div>
+            <div class="form-group">
+              <label for="signup-course">Degree Course</label>
+              <input type="text" id="signup-course" required placeholder="e.g. BE Computer Science">
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="signup-semester">Semester</label>
+              <input type="text" id="signup-semester" placeholder="e.g. 7th Semester">
+            </div>
+            <div class="form-group">
+              <label for="signup-skills">Skills (comma separated)</label>
+              <input type="text" id="signup-skills" placeholder="HTML, CSS, JS, Python">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Choose Password</label>
+            <input type="password" id="signup-password" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;">Register Registry Node <i class="fas fa-user-plus"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MAIN DASHBOARD WORKSPACE (Shown when authenticated) -->
+    <div id="dashboard-shell" class="dashboard-shell" style="display: none;">
+      
+      <!-- Sidebar Control Panel -->
+      <aside class="dashboard-sidebar glass-card">
+        <div class="user-profile-widget">
+          <div id="sidebar-avatar" class="user-avatar-large">S</div>
+          <h4 id="sidebar-user-name" class="user-name">Loading...</h4>
+          <span id="sidebar-user-role" class="user-role-badge">Student</span>
+        </div>
+
+        <ul class="dashboard-menu">
+          <!-- Student Links -->
+          <li class="role-specific student-only"><button class="menu-item-btn active" data-panel="student-dash"><i class="fas fa-chart-line"></i> Dashboard</button></li>
+          <li class="role-specific student-only"><button class="menu-item-btn" data-panel="student-projects"><i class="fas fa-file-code"></i> Submit Project</button></li>
+          <li class="role-specific student-only"><button class="menu-item-btn" data-panel="student-intern"><i class="fas fa-briefcase"></i> Apply Internship</button></li>
+          <li class="role-specific student-only"><button class="menu-item-btn" data-panel="student-notify"><i class="fas fa-bell"></i> Notifications</button></li>
+
+          <!-- Mentor Links -->
+          <li class="role-specific mentor-only"><button class="menu-item-btn" data-panel="mentor-dash"><i class="fas fa-check-square"></i> Project Review</button></li>
+
+          <!-- Admin Links -->
+          <li class="role-specific admin-only"><button class="menu-item-btn" data-panel="admin-dash"><i class="fas fa-users-cog"></i> Overview Stats</button></li>
+
+          <!-- Global Links -->
+          <li><button class="menu-item-btn" data-panel="verify-cert"><i class="fas fa-shield-alt"></i> Verify Certificate</button></li>
+          <li style="margin-top: 30px;"><button id="logout-btn" class="menu-item-btn" style="color: #f87171;"><i class="fas fa-sign-out-alt"></i> Log Out</button></li>
+        </ul>
+      </aside>
+
+      <!-- Main Panels Container -->
+      <section class="dashboard-content-panel glass-card">
+        
+        <!-- ================= STUDENT PANELS ================= -->
+        <div id="panel-student-dash" class="panel-view role-specific student-only active">
+          <div class="list-section-header">Student Overview Metrics</div>
+          
+          <div class="metrics-row">
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div class="metric-details">
+                <h4>Domain Tracks</h4>
+                <div id="student-courses-count" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-briefcase"></i></div>
+              <div class="metric-details">
+                <h4>Internship Apps</h4>
+                <div id="student-intern-count" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-award"></i></div>
+              <div class="metric-details">
+                <h4>Certificates</h4>
+                <div id="student-cert-count" class="metric-val">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns: 1.2fr 0.8fr; gap:25px; margin-top:30px;">
+            <div>
+              <h3 style="margin-bottom:15px; font-weight:700;">Enrolled learning tracks</h3>
+              <div id="student-enrollments-list"></div>
+
+              <h3 style="margin-bottom:15px; font-weight:700; margin-top:30px;">Internship application status</h3>
+              <div id="student-applications-list"></div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:15px; font-weight:700;">Signed Credentials</h3>
+              <div id="student-certs-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-student-projects" class="panel-view role-specific student-only">
+          <div class="list-section-header">Submit Project for Evaluation</div>
+          
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:35px;">
+            <form id="project-submit-form" class="glass-card" style="padding:25px;">
+              <div class="form-group">
+                <label for="project-name">Project Title</label>
+                <input type="text" id="project-name" required placeholder="E-Commerce Glassmorphism Dashboard">
+              </div>
+              <div class="form-group">
+                <label for="project-github">GitHub Repository Link</label>
+                <input type="url" id="project-github" required placeholder="https://github.com/username/repo">
+              </div>
+              <div class="form-group">
+                <label for="project-desc">Brief Description & Architecture</label>
+                <textarea id="project-desc" rows="4" required placeholder="Write a summary of the tech stack, components built, and instructions to review..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Submit Project Node <i class="fas fa-upload"></i></button>
+            </form>
+
+            <div>
+              <h3 style="margin-bottom:15px; font-weight:700;">Submitted Projects History</h3>
+              <div id="student-projects-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-student-intern" class="panel-view role-specific student-only">
+          <div class="list-section-header">Apply for Internship Program</div>
+          
+          <div style="max-width: 600px; margin: 0 auto;" class="glass-card; padding: 30px;">
+            <div class="form-group">
+              <label for="internship-selection">Select Internship Domain</label>
+              <select id="internship-selection" style="width:100%; padding:14px; background:rgba(255,255,255,0.03); border:1px solid var(--glass-border); border-radius:8px; color:white; outline:none;">
+                <option value="i1" style="background:#080710;">Full Stack Development (MERN) - 6 Months</option>
+                <option value="i2" style="background:#080710;">AI & ML Engineering - 6 Months</option>
+                <option value="i3" style="background:#080710;">DevOps & Cloud Infrastructure - 3 Months</option>
+              </select>
+            </div>
+            
+            <div style="margin:25px 0;">
+              <h4>Internship benefits include:</h4>
+              <ul style="list-style:none; margin-top:10px; display:flex; flex-direction:column; gap:10px; font-size:0.9rem; color:var(--text-muted);">
+                <li><i class="fas fa-check-circle" style="color:var(--accent-blue);"></i> Daily evaluation tasks and peer programming channels</li>
+                <li><i class="fas fa-check-circle" style="color:var(--accent-blue);"></i> Work on active production products under architecture mentors</li>
+                <li><i class="fas fa-check-circle" style="color:var(--accent-blue);"></i> Outstanding performers eligible for monthly stipends and PPOs</li>
+              </ul>
+            </div>
+
+            <button id="apply-intern-btn" class="btn btn-primary" style="width:100%;">Submit Internship Application <i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+
+        <div id="panel-student-notify" class="panel-view role-specific student-only">
+          <div class="list-section-header">System Notifications</div>
+          <div id="notifications-feed" class="notifications-feed"></div>
+        </div>
+
+        <!-- ================= MENTOR PANELS ================= -->
+        <div id="panel-mentor-dash" class="panel-view role-specific mentor-only">
+          <div class="list-section-header">Mentor Assessment Panel</div>
+          
+          <div class="metrics-row">
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-user-graduate"></i></div>
+              <div class="metric-details">
+                <h4>Active Students</h4>
+                <div id="mentor-students-active" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-folder-open"></i></div>
+              <div class="metric-details">
+                <h4>Pending Reviews</h4>
+                <div id="mentor-pending-count" class="metric-val">0</div>
+              </div>
+            </div>
+          </div>
+
+          <h3 style="margin-bottom:15px; font-weight:700;">Student Project Submissions for Evaluation</h3>
+          <div class="glass-card" style="overflow-x:auto;">
+            <table class="project-review-table">
+              <thead>
+                <tr>
+                  <th>Project Details</th>
+                  <th>Repository URL</th>
+                  <th>Status</th>
+                  <th>Evaluation Actions</th>
+                </tr>
+              </thead>
+              <tbody id="mentor-pending-list">
+                <!-- Filled Dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ================= ADMIN PANELS ================= -->
+        <div id="panel-admin-dash" class="panel-view role-specific admin-only">
+          <div class="list-section-header">Admin System Statistics</div>
+          
+          <div class="metrics-row">
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-user-graduate"></i></div>
+              <div class="metric-details">
+                <h4>Total Students</h4>
+                <div id="admin-total-users" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-file-invoice"></i></div>
+              <div class="metric-details">
+                <h4>Enrollments</h4>
+                <div id="admin-total-enrollments" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-briefcase"></i></div>
+              <div class="metric-details">
+                <h4>Applications</h4>
+                <div id="admin-total-applications" class="metric-val">0</div>
+              </div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-icon"><i class="fas fa-user-tie"></i></div>
+              <div class="metric-details">
+                <h4>Placements</h4>
+                <div id="admin-total-placements" class="metric-val">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:30px; margin-top:30px;">
+            <div>
+              <h3 style="margin-bottom:15px; font-weight:700;">Contact Form Inquiries</h3>
+              <div id="admin-messages-list"></div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:15px; font-weight:700;">System Registered Users</h3>
+              <div id="admin-users-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= GLOBAL PANELS ================= -->
+        <div id="panel-verify-cert" class="panel-view">
+          <div class="verify-portal-card glass-card">
+            <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--accent-blue); margin-bottom: 20px;"></i>
+            <h2>Credential Registry Verification</h2>
+            <p style="color: var(--text-muted); margin-top: 5px;">Verify the authenticity of any signed DreamsGuider certificate node.</p>
+            
+            <form id="verify-form">
+              <div class="verify-input-group">
+                <input type="text" id="verify-id-input" required placeholder="Enter certificate ID (e.g. DG-MERN-89304)">
+                <button type="submit" class="btn btn-primary">Verify Hash <i class="fas fa-search"></i></button>
+              </div>
+            </form>
+
+            <div id="verify-result-box" class="verify-result-box glass-card">
+              <!-- Results -->
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Script Loaders -->
+  <script src="js/portal.js"></script>
+</body>
+</html>
